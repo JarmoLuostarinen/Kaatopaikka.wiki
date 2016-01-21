@@ -2,4 +2,4 @@
 
 [Etusivu](Home)
 
-![Nuija hurtta](https://www.facebook.com/photo.php?fbid=887667697958970&set=pb.100001472450900.-2207520000.1453367227.&type=3&size=960%2C720)
+![jep](https://scontent-arn2-1.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/1908294_887667694625637_1139624004500978414_n.jpg?oh=f3055f6b7093a49d659d97ee899463de&oe=572FBA20)
