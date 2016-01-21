@@ -12,5 +12,7 @@ Mahdollinen asiakas
 ##Välineet ja vehkeet:
 
 Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+![](https://www.lucidchart.com/publicSegments/view/6372925d-6aff-41d7-a600-046eb359a3c9/image.png)
+
 
 [appi](https://www.lucidchart.com/publicSegments/view/6372925d-6aff-41d7-a600-046eb359a3c9/image.png)
