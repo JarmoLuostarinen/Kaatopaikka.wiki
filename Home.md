@@ -4,7 +4,7 @@
 
 ### Jännä
 
-_ Jännempi_
+_Jännempi_
 
 * Moikka Moikka Moikka
 * Moikka Moikka Moikka
