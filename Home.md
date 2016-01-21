@@ -1,5 +1,9 @@
 # Welcome to the Kaatopaikka wiki!
 
+| Otus | Nimi | paino | korkeus |
+|:----:|:----:|:----:|:----:|
+| Lammas | Mauri | 55 kg | 57 cm |
+| Aasi | Sampsa | 70 kg | 179 cm |
 ## Uus
 
 ### Jännä
