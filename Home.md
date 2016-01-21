@@ -4,7 +4,7 @@
 
 ### Jännä
 
-_Jännempi_
+[Tästä toinen sivu](Jännempi)
 
 * Moikka Moikka Moikka
 * Moikka Moikka Moikka
