@@ -101,6 +101,7 @@ Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
   * [Linkki asiakasprofiiliin 6](Asiakas6)
   * [Linkki asiakasprofiiliin 7](Asiakas7)
   * [Linkki asiakasprofiiliin 8](Asiakas8)
+  * [Linkki asiakasprofiiliin 9](Asiakas9)
 
 
 ## Sidosryhmäkartta (Stakeholder map)
