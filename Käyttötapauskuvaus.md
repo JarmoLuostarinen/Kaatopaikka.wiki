@@ -9,10 +9,9 @@ http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173
 Kiitokset alkuperäisen tekijöille!
 
 
-## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
+## LISÄLAITTEEN HALLINTA
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Käyttäjä hallinnoi Pet capsulen lisä-ominaisuuksia
 
 ## Kuva
 
