@@ -16,7 +16,7 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 ## Kuva
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
+![](https://www.lucidchart.com/invitations/accept/f84f1716-dc8d-42d4-a405-55cf301cda04)
 
 Alkuperäinen lähde: wikipedia.org
 
