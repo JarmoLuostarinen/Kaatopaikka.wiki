@@ -28,7 +28,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
+* Lisälaitteelle pitää olla mahdollisus määritellä annettavan annoksen määrä
 * Tervehdysviesti on pääkäyttäjän muokattavissa
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
