@@ -1,11 +1,11 @@
-# Ominaisuus Etäruokinta
+# Ominaisuus Herkkuautomaatti
 
 * Ominaisuuden vastuuhenkilö: Jarmo Luostarinen
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
 
-Etäruokinta antaa ruokaa lemmikille haluttaessa, tai ajastetusti
+Herkkuautomaatti antaa herkun lemmikille käyttäjän halutessa
 
 ### Käyttötapaukset (Use Cases)
 
@@ -17,7 +17,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että voin ruokkia lemmikkiäni halutessani, tai ajastaa ruokinta-automaatin toimimaan tietyllä aikavälillä.
+* _Käyttäjänä haluan, että voin palkita lemmikkini hyvästä käytöksestä herkuilla.
 * _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
 #3
 
