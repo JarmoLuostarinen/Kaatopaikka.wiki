@@ -1,35 +1,53 @@
-Ominaisuus Sähköpanta
-Ominaisuuden vastuuhenkilö: Jarmo Luostarinen
-Status (Ehdotus/Hyväksytty/Hylätty)
-Kuvaus
+# Ominaisuus Sähköpanta
 
-SÄhkötoimisen haukkupannan tyylinen panta, joka on ohjattavissa etänä videopuhelun yhteydessä
+* Ominaisuuden vastuuhenkilö: Jarmo Luostarinen
+* Status (Ehdotus/Hyväksytty/Hylätty)
 
-Käyttötapaukset (Use Cases)
+### Kuvaus
+
+Panta on sähkötoimisen haukkupannan tyylinen laite, jota voidaan ohjata Petcapsule App:in kautta videopuhelun yhteydessä.
+
+### Käyttötapaukset (Use Cases)
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-Use Case 1
-Use Case 1
-Alustavat käyttäjätarinat (User Storys)
-
-Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon
-Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa! #3
-Käyttöliittymänäkymä/mock
+* [Use Case 1](link to use case)
+* [Use Case 1](link to use case)
 
 
+### Alustavat käyttäjätarinat (User Storys)
 
-Ominaisuuteen liittyvät toiminnalliset vaatimukset
+* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
+* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+#3
 
-Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-Tervehdysviesti on pääkäyttäjän muokattavissa
-Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+### Käyttöliittymänäkymä/mock
 
-Uuden tervehdysviestin generointi saa kestää < 0.5 s
-Ominaisuuteen liittyvät rajaukset
+![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
 
-Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-Testauksessa huomioitavaa:
 
-Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-Aikataulu/Roadmap
+### Ominaisuuteen liittyvät toiminnalliset vaatimukset
+
+* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
+* Tervehdysviesti on pääkäyttäjän muokattavissa
+
+### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+
+* Uuden tervehdysviestin generointi saa kestää < 0.5 s
+* 
+
+### Ominaisuuteen liittyvät rajaukset
+
+* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+
+
+### Testauksessa huomioitavaa:
+
+* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
+* 
+
+
+### Aikataulu/Roadmap
+
+
+
