@@ -28,8 +28,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Panta toimii bluetooth-yhteydellä ja sähköisku voidaan antaa vain eläimen ollessa näkyvillä näyttöpäätteellä.
+
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
@@ -38,7 +38,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Sähköiskua ei voi antaa yli 50 metrin etäisyydelle.
 
 
 ### Testauksessa huomioitavaa:
