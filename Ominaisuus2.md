@@ -17,9 +17,9 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että voin ruokkia lemmikkiäni halutessani, tai ajastaa ruokinta-automaatin toimimaan tietyllä aikavälillä.
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* _Käyttäjänä haluan, että voin ruokkia lemmikkiäni halutessani.
+* _Käyttäjä haluaa ajastaa ruokinta-automaatin toimimaan tietyllä aikavälillä.
+
 
 ### Käyttöliittymänäkymä/mock
 
