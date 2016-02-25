@@ -11,8 +11,8 @@ Etäruokinta antaa ruokaa lemmikille haluttaessa, tai ajastetusti
 
 Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](https://github.com/Jusqu123/kaatispaikka/wiki/K%C3%A4ytt%C3%B6tapaus-6-Lis%C3%A4osan-k%C3%A4ytt%C3%B6)
-* [Use Case 1](https://github.com/Jusqu123/kaatispaikka/wiki/K%C3%A4ytt%C3%B6tapauskuvaus-5-Lis%C3%A4osan-k%C3%A4ytt%C3%B6notto)
+* [Use Case 4](https://github.com/Jusqu123/kaatispaikka/wiki/K%C3%A4ytt%C3%B6tapaus-6-Lis%C3%A4osan-k%C3%A4ytt%C3%B6)
+* [Use Case 6](https://github.com/Jusqu123/kaatispaikka/wiki/K%C3%A4ytt%C3%B6tapauskuvaus-5-Lis%C3%A4osan-k%C3%A4ytt%C3%B6notto)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
