@@ -1,9 +1,9 @@
-Ominaisuus XXXXXXX
-Ominaisuuden vastuuhenkilö: Marko Polo
+Ominaisuus Sähköpanta
+Ominaisuuden vastuuhenkilö: Jarmo Luostarinen
 Status (Ehdotus/Hyväksytty/Hylätty)
 Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+SÄhkötoimisen haukkupannan tyylinen panta, joka on ohjattavissa etänä videopuhelun yhteydessä
 
 Käyttötapaukset (Use Cases)
 
