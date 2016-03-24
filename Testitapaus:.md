@@ -20,9 +20,9 @@ Tarkistetaan, että sovellus vastaanottaa ja tallentaa käyttäjän aktivoimat l
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
+  * Vaatimus:    
   * Käyttötapaus:[Lisäosan käyttöönotto](https://github.com/Jusqu123/kaatispaikka/wiki/K%C3%A4ytt%C3%B6tapaus-6-Lis%C3%A4osan-k%C3%A4ytt%C3%B6)
-  * Ominaisuus: [XXXXX]()
+ 
 
 ### Alkutilanne (Pre-state): 
 
