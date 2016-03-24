@@ -1,14 +1,14 @@
 ### Testitapaus ID  : Lisälaitteenvalinta
 
   * Testitapauksen suunnittelija: Jarmo Luostarinen
-  * Testitapauksen hyväksyjä: Tarhytti
+  * Testitapauksen hyväksyjä: Sampsa Kautto
   * Luontipvm : 24.03.2016
 
 ### Päivityshistoria
 
 * versio 1.1 - 24.03.2016 - Jarmo Luostarinen - Ennen ohjelmointia tehtävä testaus
-* versio 1.0 - 24.12.2015 - Tarhytti - testitapaus hyväksytty
-* versio 0.1 - 26.06.2015 - Narsuman - testitapaus luotu
+* versio 1.0 - 24.03.2016 - Sampsa Kautto - testitapaus hyväksytty
+
 
 ### Testin kuvaus
 
