@@ -21,32 +21,32 @@ Tarkistetaan, ettei panta ole haitallinen ja toimii käskystä.
 ### Linkit
 
   * Vaatimus:    
-  * Käyttötapaus:[Lisäosan käyttöönotto](https://github.com/Jusqu123/kaatispaikka/wiki/K%C3%A4ytt%C3%B6tapaus-6-Lis%C3%A4osan-k%C3%A4ytt%C3%B6)
+  * Käyttötapaus:[Sähköpanta](https://github.com/Jusqu123/kaatispaikka/wiki/Ominaisuus-S%C3%A4hk%C3%B6panta)
  
 
 ### Alkutilanne (Pre-state): 
 
-PetCapsule on käynnissä, lisäosia ei ole asennettu.
+PetCapsule on käynnissä, sähköpanta asennettu sovellukseen.
 
 ### Testiaskeleet (Test Steps)
 
 
- 1. Asenna lisäosa
- 2. Asenna toinen lisäosa
- 3. Tarkastele tunnistaako sovellus lisäosat
+ 1. käynnistä lisäosa: sähköpanta
+ 2. Paina nappia, joka antaa käskyn sähköiskulle
+ 3. Tarkastele ettei sähköisku ole liian voimakas
 
 ### Huomioitava testin aikana
 
 esim
- * *Huomioi:* Lisäosat tallentuu sovellukseen käyttäjän käytettäväksi
- * *Huomioi:* Lisäosat löytyvät valikosta
- * *Huomioi:* Lisäosat aktivoituvat
+ * *Huomioi:* Sähköpanta käynnistyy
+ * *Huomioi:* Sähköpanta antaa sähköiskun
+ * *Huomioi:* Sähköisku ei ole liian voimakas
 
 ### Testin lopputilanne (End-State)
 
-Lisäosat tallentui sovellukseen ja löytyi valikosta, sekä aktivoitui.
+Sähköpanta aktivoitui, eikä aiheuta eläimelle vahinkoa.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Lisäosat tallentuu ja löytyy valikosta, sekä on aktivoitavissa
-FAIL Lisäosa ei tallennu, löydy ,tai käynnisty 
+PASS Sähköpanta käynnistyy, eikä anna vaarallista määrää sähköä
+FAIL Sähköpanta ei käynnisty, tai grillaa lemmikin
