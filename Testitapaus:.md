@@ -1,4 +1,4 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : Lisälaitteenvalinta
 
   * Testitapauksen suunnittelija: Jarmo Luostarinen
   * Testitapauksen hyväksyjä: Tarhytti
@@ -6,49 +6,47 @@
 
 ### Päivityshistoria
 
-* versio 1.1 - 24.03.2016 - Tarhytti - pohjaan tehty kosmeettisia muutoksia
+* versio 1.1 - 24.03.2016 - Jarmo Luostarinen - Ennen ohjelmointia tehtävä testaus
 * versio 1.0 - 24.12.2015 - Tarhytti - testitapaus hyväksytty
 * versio 0.1 - 26.06.2015 - Narsuman - testitapaus luotu
 
 ### Testin kuvaus
 
-esim: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
+Tarkastetaan löytyykö alasvetovalikosta rekisteröidyt lisälaitteet
 
 ### Testin tavoite
 
-esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
+Tarkistetaan, että sovellus vastaanottaa ja tallentaa käyttäjän aktivoimat lisälaitteet.
 
 ### Linkit
 
   * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
+  * Käyttötapaus:[Lisäosan käyttöönotto](https://github.com/Jusqu123/kaatispaikka/wiki/K%C3%A4ytt%C3%B6tapaus-6-Lis%C3%A4osan-k%C3%A4ytt%C3%B6)
   * Ominaisuus: [XXXXX]()
 
 ### Alkutilanne (Pre-state): 
 
-esim: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
+PetCapsule on käynnissä, lisäosia ei ole asennettu.
 
 ### Testiaskeleet (Test Steps)
 
-esim
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
- 1. Aseta palvelun kuormitus
- 2. Mittaa kirjaantumiseen kuluva aika
- 3. Kirjaudu ulos palvelusta
+
+ 1. Asenna lisäosa
+ 2. Asenna toinen lisäosa
+ 3. Tarkastele tunnistaako sovellus lisäosat
 
 ### Huomioitava testin aikana
 
 esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+ * *Huomioi:* Lisäosat tallentuu sovellukseen käyttäjän käytettäväksi
+ * *Huomioi:* Lisäosat löytyvät valikosta
+ * *Huomioi:* Lisäosat aktivoituvat
 
 ### Testin lopputilanne (End-State)
 
-esim.
- - Jokainen kirjaantuminen onnistui
+Lisäosat tallentui sovellukseen ja löytyi valikosta, sekä aktivoitui.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+PASS Lisäosat tallentuu ja löytyy valikosta, sekä on aktivoitavissa
+FAIL Lisäosa ei tallennu, löydy ,tai käynnisty 
